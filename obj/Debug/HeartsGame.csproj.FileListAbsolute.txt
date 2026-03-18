@@ -1,0 +1,10 @@
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\bin\Debug\HeartsGame.exe.config
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\bin\Debug\HeartsGame.exe
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\bin\Debug\HeartsGame.pdb
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\obj\Debug\HeartsGame.csproj.AssemblyReference.cache
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\obj\Debug\HeartsGame.Form1.resources
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\obj\Debug\HeartsGame.Properties.Resources.resources
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\obj\Debug\HeartsGame.csproj.GenerateResource.cache
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\obj\Debug\HeartsGame.csproj.CoreCompileInputs.cache
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\obj\Debug\HeartsGame.exe
+C:\Users\rashi\Desktop\C#\HeartsGame\HeartsGame\obj\Debug\HeartsGame.pdb
